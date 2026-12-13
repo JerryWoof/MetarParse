@@ -68,8 +68,10 @@ the right parser for you.
 ## Install
 
 ```bash
-pip install metar-parse
+pip install "metar-parse @ git+https://github.com/JerryWoof/MetarParse.git@v0.1.0"
 ```
+
+The package isn't on PyPI yet, so install it from the tagged GitHub release.
 
 From source:
 
