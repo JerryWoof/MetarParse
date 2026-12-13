@@ -1,7 +1,7 @@
 # MetarParse
 
 [![CI](https://github.com/JerryWoof/MetarParse/actions/workflows/ci.yml/badge.svg)](https://github.com/JerryWoof/MetarParse/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://github.com/JerryWoof/MetarParse)
+[![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue)](https://github.com/JerryWoof/MetarParse)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 **Fast, tolerant METAR & TAF parser for Python.**
